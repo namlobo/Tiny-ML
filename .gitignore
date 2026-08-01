@@ -1,0 +1,21 @@
+# Private Interview Notes & Internal Docs (Local Only)
+docs/INTERVIEW_GUIDE.md
+docs/
+
+# Python & Environment
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+env/
+venv/
+ENV/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
