@@ -2,6 +2,14 @@
 
 A lightweight, modular Deep Learning framework built entirely from scratch using **Python** and **NumPy**. This project demonstrates the core mathematical and algorithmic foundations of neural networks — including matrix calculus for forward/backward propagation, numerically stable activation functions, loss functions, and gradient descent optimization — without relying on high-level deep learning frameworks like PyTorch or TensorFlow.
 
+## 🧭 Architecture Overview
+
+The diagram below shows how the training and benchmarking entry points connect to the TinyML core, dataset utilities, model components, and generated results.
+
+<p align="center">
+  <img src="diagram.png" alt="TinyML architecture showing training, benchmarking, dataset utilities, model components, and result artifacts" width="100%">
+</p>
+
 ---
 
 ## 🌟 Key Features
